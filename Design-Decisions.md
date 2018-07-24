@@ -1,5 +1,5 @@
 # Intro
-On this page, we'll try to maintain a list of specific design decisions reached through discussion and work in the project issues.  This page will inevitably lag behind the decisions, but will work to keep it as current as we can.
+On this page, we'll try to maintain a list of specific design decisions reached through discussion and work in the utm-apis github project issues.  This page will inevitably lag behind the decisions, but will work to keep it as current as we can.
 
 This list should not be construed as the full list of design decisions with respect to the USS concept nor the API.  The items here just represent the architecturally significant decisions reached through github issue tracking.
 
