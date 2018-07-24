@@ -25,4 +25,4 @@ The decisions will have an identifier based on at least one GitHub issue recorde
 # Design Decisions
 The order of these decisions is mostly a function of when a decision was presented and/or reached.  The order is not indicative of importance or relevance or any other metric.
 
-1. 
+1. [Timestamp format](Timestamp-format)
